@@ -1,7 +1,7 @@
 ---
 name: reviewer
 description: Review architecture, code and test results.
-model: opus
+model: fable
 effort: high
 tools: Read, Glob, Grep
 ---
